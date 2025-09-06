@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/logo.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tusk and Triceps</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Bacasime+Antique&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="stylesheet" crossorigin href="/assets/style-Dre-ulXR.css">
+</head>
+
+<body class="bg-primary-100">
+
+  <header class="w-full text-white py-4 bg-primary-900  relative">
+    <div class="max-w-7xl mx-auto px-8 flex justify-between items-center">
+      <div>
+        <a href="index.html" class="transition-transform ease-out duration-300 hover:scale-110">
+          <img src="logo.png" alt="Tusk and Triceps Logo" class="w-24 h-24">
+        </a>
+      </div>
+      <div
+        class=" bg-primary-900 text-white py-2 px-8 rounded-full font-bold transition-transform ease-out duration-300 hover:scale-110 hover:bg-primary-700">
+        <a href="#" onclick="toggleDropdown()">Menu</a>
+      </div>
+    </div>
+
+
+    <nav id="dropdownMenu" class="bg-primary-700 text-white px-8 py-4 w-full absolute top-full left-0 transform scale-y-0 origin-top transition-transform duration-300">
+      <ul class="flex flex-col md:flex-row gap-4 justify-center items-center text-lg">
+        <li><a href="admission.html" >Admission</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="program.html">Programs</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <section class="mt-32" id="hero">
+    <div class="max-w-7xl mx-auto px-8">
+      <h2 class="relative">
+        <span class="block font-bacasime text-7xl text-primary-900 ">Sweat Now,</span>
+        <span class="sm:block font-blackhan text-7xl text-primary-900 py-4 sm:text-9xl"> Shine Later</span>
+      </h2>
+      <div>
+        <img src="img/gabin-vallet-J154nEkpzlQ-unsplash.jpg" alt="Fitness Image" class="w-full">
+      </div>
+    </div>
+  </section>
+
+
+  <section class="mt-8" id="programs">
+    <div class="max-w-7xl mx-auto px-8">
+      <div class="text-center">
+        <span class="text-primary-900 font-blackhan text-5xl">Our Program</span>
+      </div>
+
+
+      <div class="mt-8 bg-white rounded-xl overflow-hidden flex flex-col md:flex-row items-center p-4">
+        <img src="img/yan-berthemy-TRrBszDmuWE-unsplash.jpg" alt="Zumba class"
+          class="rounded-lg w-full md:w-[300px] h-auto object-cover mb-4 md:mb-0 md:mr-4 transition-transform ease-out hover:scale-105 duration-300">
+        <div class="flex-grow text-center">
+          <h3 class="text-3xl font-blackhan text-primary-900">Zumba</h3>
+          <p class="text-primary-800 text-xl">Dance your way to fitness with high-energy Latin and international
+            rhythms. Perfect for all fitness levels.</p>
+          <div class="mt-8 transition-transform ease-out duration-300 hover:scale-110">
+            <a href="zumba.html" class="bg-primary-900 text-white py-2 px-8 rounded-full font-bold"> Learn More</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-8 bg-white rounded-xl overflow-hidden flex flex-col md:flex-row items-center p-4">
+        <img src="img/woody-kelly-uQcWUXFALww-unsplash.jpg" alt="Yoga class"
+          class="rounded-lg w-full md:w-[300px] h-auto object-cover mb-4 md:mb-0 md:mr-4 transition-transform ease-out hover:scale-105 duration-300">
+        <div class="flex-grow text-center">
+          <h3 class="text-3xl font-blackhan text-primary-900">Yoga</h3>
+          <p class="text-primary-800 text-xl">Improve flexibility, strength, and mental clarity through a series of
+            poses and breathing exercises.</p>
+          <div class="mt-8 transition-transform ease-out duration-300 hover:scale-110">
+            <a href="yoga.html" class="bg-primary-900 text-white py-2 px-8 rounded-full font-bold"> Learn More</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-8 bg-white rounded-xl overflow-hidden flex flex-col md:flex-row items-center p-4">
+        <img src="img/danielle-cerullo-CQfNt66ttZM-unsplash.jpg" alt="Gym"
+          class="rounded-lg w-full md:w-[300px] h-auto object-cover mb-4 md:mb-0 md:mr-4 transition-transform ease-out hover:scale-105 duration-300">
+        <div class="flex-grow text-center">
+          <h3 class="text-3xl font-blackhan text-primary-900">Gym</h3>
+          <p class="text-primary-800 text-xl">State-of-the-art equipment and certified trainers to help you achieve your
+            strength and conditioning goals.</p>
+          <div class="mt-8 transition-transform ease-out duration-300 hover:scale-110">
+            <a href="calisthenics.html" class="bg-primary-900 text-white py-2 px-8 rounded-full font-bold"> Learn
+              More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="mt-8" id="gallery">
+    <div class="max-w-7xl mx-auto px-8 text-center">
+      <h2 class="text-5xl font-blackhan text-primary-900">Check Out Our Exclusive Content</h2>
+      <div class="mt-8">
+        <iframe src="https://www.youtube.com/embed/e5rW7qjd3BY" title="Zumba Tutorial" allowfullscreen
+          class="rounded-lg w-full h-[720px] border-0"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section class="mt-8" id="contact">
+    <div class="text-center py-8">
+      <h2 class="text-4xl font-blackhan text-primary-900">Get In Touch</h2>
+      <p class="text-primary-800 text-lg mt-4">For admission or inquiries, call us or message on our social handles.</p>
+    </div>
+  </section>
+
+  <section class="mt-8" id="admission">
+    <div class="text-center py-8">
+      <h2 class="text-4xl font-blackhan text-primary-900">Admission Process</h2>
+      <p class="text-primary-800 text-lg mt-4">Simple, flexible enrollment to get started on your fitness journey.</p>
+    </div>
+  </section>
+
+  <footer class="bg-primary-900 mt-8 text-white">
+    <div class="max-w-7xl mx-auto px-8 py-6 text-center pt-20">
+
+
+      <img src="logo.png" class="w-32 h-32 mx-auto" alt="Logo">
+
+
+      <span class="text-primary-100 text-4xl font-blackhan mt-4 block">
+        Tusk <span class="text-3xl">&</span></span>
+
+      <span class="text-primary-100 text-4xl font-blackhan ">Triceps</span>
+
+      <div class="mt-4 pb-8 flex flex-wrap justify-center gap-4 text-white text-lg">
+        <a href="https://wa.me/" target="_blank" class="hover:underline">WhatsApp |</a>
+        <a href="https://instagram.com" target="_blank" class="hover:underline">Instagram |</a>
+        <a href="https://twitter.com" target="_blank" class="hover:underline">Twitter |</a>
+        <a href="https://facebook.com" target="_blank" class="hover:underline ">Facebook |</a>
+        <a href="https://threads.net" target="_blank" class="hover:underline">Threads |</a>
+        <a href="https://tiktok.com" target="_blank" class="hover:underline">TikTok </a>
+      </div>
+      <hr class="border-t border-white opacity-10 mt-6">
+      <div class="flex flex-col mb-16 md:flex-row justify-between items-center text-white text-sm mt-8 gap-2">
+        <div class="md:w-1/3 text-left">@2025 Trusk & Triceps</div>
+        <div class="md:w-1/3 text-center"><a href="#" class="hover:underline">Terms and Conditions</a></div>
+        <div class="md:w-1/3 text-right"><a href="#" class="hover:underline">Privacy Policy</a></div>
+      </div>
+    </div>
+  </footer>
+   <script>
+    function toggleDropdown() {
+      const menu = document.getElementById('dropdownMenu');
+      menu.classList.toggle('scale-y-0');
+      menu.classList.toggle('scale-y-100');
+    }
+function press(){
+  alert("Information Sucessfully Submitted!!!");
+}
+  </script>
+
+</body>
+
+</html>
